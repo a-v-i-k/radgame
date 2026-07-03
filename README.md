@@ -78,18 +78,33 @@ This produces `dist/radgame.exe`.
 
 ```
 radgame/
-├── src/                  # Source code
-│   ├── radgame.py        # Core game engine
-│   ├── radgamegui.py     # Tkinter GUI
-│   ├── graph.py          # Graph algorithms
-│   ├── unionfind.py      # Union-find data structure
-│   ├── library.py        # Colors and quotes
-│   └── radgame.ico       # App icon
-├── design/               # UML class skeletons, screenshots, design assets
-├── db/                   # Original raw data (colors, quotes), later
-│                         # preprocessed and inlined into library.py
-├── Build.bat             # Builds the Windows executable
-└── README.md
+├── db/
+│   ├── colors/           # Color database
+│   │   ├── rgb.txt
+│   │   ├── x11colors.py
+│   │   └── xlicense.txt
+│   └── quotes/           # Quote database
+│       ├── JakubPetriska.zip
+│       └── quotes.py
+├── design/               # Design assets and UML diagrams
+│   ├── radgame.bmp
+│   ├── radgame.gaphor
+│   ├── radgamegui.gaphor
+│   ├── radgame_uml.py
+│   ├── radgamegui_uml.py
+│   └── screenshot.png
+├── src/                  # Application source code
+│   ├── graph.py
+│   ├── library.py
+│   ├── radgame.ico
+│   ├── radgame.py
+│   ├── radgamegui.py
+│   ├── radgame_testing.py
+│   └── unionfind.py
+├── Build.bat
+├── LICENSE
+├── README.md
+└── TODO.md
 ```
 
 ---
