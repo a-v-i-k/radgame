@@ -70,6 +70,8 @@ Build.bat
 
 This produces `dist/radgame.exe`.
 
+> **Note:** Windows may show a SmartScreen warning when running `radgame.exe`, since it isn't signed with a code-signing certificate.
+
 ---
 
 ## Project Structure
